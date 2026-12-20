@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Практический гайд Инны Мардарь: девять проверок объявления и три запроса для ИИ."><title>Почему объявление смотрят, а не пишут — Инна Мардарь</title>
+<style>
+@font-face{font-family:Fira;src:url('fonts/FiraSansExtraCondensed-Black.ttf') format('truetype');font-weight:900;font-display:swap}
+@font-face{font-family:Unbounded;src:url('fonts/Unbounded-ExtraBold.ttf') format('truetype');font-weight:800;font-display:swap}
+@font-face{font-family:Alice;src:url('fonts/Alice-Regular.ttf') format('truetype');font-display:swap}
+:root{--sand:#F2E8D8;--ink:#4A2E24;--red:#B3261E;--wine:#7A1230;--gold:#F6D98B;--muted:#9C6B4E;--paper:#fffaf2}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--sand);font-family:Alice,Georgia,serif;font-size:18px;line-height:1.55}button,a{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:12px 17px;background:var(--red);color:var(--sand)}button:hover{background:var(--wine)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--wine);outline-offset:3px}button.secondary{color:var(--ink);background:transparent;border:1px solid var(--muted)}button.secondary:hover{background:#e8d8c3}h1,h2,h3,p{margin:0}h1,h2{font-family:Fira,'Arial Narrow',Arial,sans-serif;font-weight:900;line-height:1.03}h1{font-size:clamp(48px,8vw,100px);letter-spacing:-.02em}h2{font-size:clamp(32px,4vw,48px)}h3{font-size:22px;line-height:1.3}.wrap{max-width:1120px;margin:auto;padding:0 24px}header{border-bottom:1px solid #9c6b4e88;padding:20px 0}.head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.name{font-family:Unbounded,Arial,sans-serif;font-size:16px;font-weight:800}.name small{font-family:Alice,Georgia,serif;font-size:15px;display:block;font-weight:400}.progressbox{min-width:170px}.progressbox span{font-size:15px}progress{width:100%;height:9px;accent-color:var(--red);display:block}.hero{padding:60px 0 42px;display:grid;grid-template-columns:1.5fr 1fr;gap:42px;align-items:center}.accent{color:var(--red)}.intro{margin:18px 0;max-width:630px;font-size:22px}.mini{background:var(--wine);color:var(--sand);border-radius:24px;padding:24px;box-shadow:0 12px 35px #4a2e2420}.mini h2{color:var(--gold);font-size:32px}.nine{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}.tile{min-height:84px;display:grid;align-content:center;text-align:center;border-radius:12px;background:#F2E8D8;color:var(--ink);padding:8px 4px;font-size:15px;line-height:1.15}.tile.done{background:var(--gold);color:var(--wine)}.prep{border-top:1px solid #9c6b4e88;border-bottom:1px solid #9c6b4e88;padding:22px 0}.prep strong{font-family:Unbounded,Arial,sans-serif;font-size:13px}.prep p{margin-top:5px}.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center; margin:30px 0 18px}.actions h2{margin-right:auto}.step{background:var(--paper);border:1px solid #9c6b4e55;border-radius:24px;padding:26px;margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:24px}.step small{color:var(--red);font-family:Unbounded,Arial,sans-serif;font-size:12px;font-weight:800}.step h2{margin:8px 0 12px;font-size:38px}.checks{margin-top:16px;display:grid;gap:12px}.check{display:grid;grid-template-columns:23px 1fr;gap:10px;align-items:start;padding:9px 0;border-top:1px solid #9c6b4e44}.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--wine)}.check span{display:block;font-size:16px}.prompt{padding:20px;background:var(--sand);border-left:4px solid var(--red);border-radius:0 16px 16px 0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45;font-size:17px;margin:10px 0}.label{font-family:Unbounded,Arial,sans-serif;font-size:12px;font-weight:800}.result{padding:32px 0 42px}.result p{margin:12px 0}.footer{background:var(--wine);color:var(--sand);padding:42px 0}.footer h2{color:var(--gold);max-width:680px}.footer p{max-width:760px;margin:14px 0}.footer button{background:var(--gold);color:var(--wine);font-weight:bold}.footnote{font-size:15px}.toast{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--sand);padding:10px 20px;border-radius:12px;max-width:92%;z-index:5;pointer-events:none}.toast:empty{display:none}@media(max-width:750px){.hero,.step{grid-template-columns:1fr;gap:18px}.hero{padding:35px 0 24px}.wrap{padding:0 18px}.step{padding:20px}.step h2{font-size:34px}.actions h2{width:100%}.tile{min-height:75px}.intro{font-size:20px}.mini{padding:18px}.name{font-size:13px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Вариант оформления для согласования 20.12.2026 */
+:root{--sand:#F2E8D8;--ink:#4A2E24;--red:#B3261E;--wine:#7A1230;--gold:#D8C3A5;--muted:#9C6B4E;--milk:#C5A38B;--paper:#FFFAF2;--cocoa-light:#E9DBCC}
+body{font-family:"Segoe UI",Arial,sans-serif;font-size:18px;line-height:1.55}
+header{background:var(--wine);color:var(--sand);border-bottom:0}
+.name small{font-family:"Segoe UI",Arial,sans-serif;color:var(--sand)}
+progress{accent-color:var(--milk)}
+.hero{padding-top:48px;position:relative}
+.hero h1{font-size:clamp(48px,7vw,86px)}
+.intro{font-size:21px}
+.mini{background:var(--wine);border-radius:18px;padding:24px;box-shadow:none;border:1px solid var(--wine)}
+.mini h2{color:var(--sand)}
+.tile{background:var(--cocoa-light);font-family:"Segoe UI",Arial,sans-serif;font-weight:600;min-height:90px;border:1px solid var(--milk);border-radius:8px;position:relative;padding:14px 4px;box-shadow:0 2px 0 #4a2e2422}
+.tile.done{background:var(--milk);color:var(--ink);border-color:var(--sand)}
+.tile.done:after{content:"✓";position:absolute;top:3px;right:5px;font-weight:800;font-size:13px;color:var(--wine)}
+.prep{background:var(--cocoa-light);border-top:1px solid var(--milk);border-bottom:1px solid var(--milk)}
+.step{border-radius:16px;border:1px solid var(--milk);border-top:4px solid var(--wine);padding:30px;background:var(--paper)}
+.step small{color:var(--wine)}
+.step h2{font-size:clamp(29px,3.8vw,40px);line-height:1.1}
+.check{padding:12px 0;border-top:1px solid var(--milk)}
+.check span{font-size:16px;line-height:1.5}
+.prompt{background:var(--cocoa-light);border-left:4px solid var(--wine);color:var(--ink);padding:20px;line-height:1.55;font-size:17px}
+.label{color:var(--wine);font-size:13px}
+button{border-radius:10px;font-weight:650}
+button.secondary{border-color:var(--muted)}
+.footer h2{color:var(--sand)}
+.footer button{background:var(--milk);color:var(--ink)}
+.footer .socials{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 16px}
+.socials a,.primary-link{display:inline-flex;align-items:center;gap:9px;text-decoration:none;padding:12px 16px;border-radius:10px;font-weight:700;color:var(--sand);border:1px solid var(--milk)}
+.socials a:hover{background:#ffffff18}
+.primary-link{background:var(--red);border:none;margin:0 8px 8px 0}
+.primary-link:hover{background:#98231D}
+.socials .social-icon{display:inline-grid;place-items:center;width:25px;height:25px;border:1px solid var(--milk);border-radius:50%;font-size:12px;line-height:1}
+.ornament{height:13px;margin:0;border:0;background-color:var(--sand);background-image:linear-gradient(45deg,transparent 42%,var(--wine) 42% 48%,transparent 48%),linear-gradient(-45deg,transparent 42%,var(--red) 42% 48%,transparent 48%);background-size:22px 13px;opacity:.8}
+.footer .ornament{margin:28px 0 18px;background-color:transparent;background-image:linear-gradient(45deg,transparent 42%,var(--milk) 42% 48%,transparent 48%),linear-gradient(-45deg,transparent 42%,var(--milk) 42% 48%,transparent 48%);max-width:180px}
+@media(max-width:750px){.hero{padding-top:32px}.step{padding:20px}.tile{min-height:72px}.step h2{font-size:33px}.socials a{flex:1;justify-content:center;min-width:100px}}
+
+/* Интерактивная рабочая тетрадь */
+.step{grid-template-columns:1fr 1.07fr;gap:26px;align-items:start}
+.step-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.step-num{font:900 57px/1 Fira,'Arial Narrow',Arial,sans-serif;color:var(--wine)}
+.step-kicker{font-size:12px;letter-spacing:.07em;color:var(--wine);font-weight:750;flex:1}
+.status{font-size:13px;font-weight:700;border:1px solid var(--milk);color:var(--wine);padding:7px 10px;border-radius:20px;white-space:nowrap}
+.status.complete{background:var(--wine);color:var(--sand);border-color:var(--wine)}
+.step-bar{height:5px;border-radius:5px;overflow:hidden;background:var(--cocoa-light);margin:0 0 16px}
+.step-bar span{height:100%;display:block;background:var(--wine);transition:width .2s}
+.tile{border:1px solid var(--milk);cursor:pointer;width:100%;color:var(--ink);font-weight:650;line-height:1.2}
+.tile:hover{background:#e2c6af;color:var(--ink)}
+.tile.done{background:var(--milk);color:var(--ink)}
+.tile:focus-visible{outline:2px solid var(--sand);outline-offset:2px}
+.prompt{margin-bottom:14px}
+.prompt-label{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.prompt-label small{font-family:inherit;color:var(--wine);font-size:11px}
+.author-note{grid-column:1/-1;border-top:1px solid var(--milk);padding-top:17px;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.author-icon{font-size:30px;color:var(--wine);line-height:1}
+.author-note p{font-family:Alice,Georgia,serif;font-size:19px;font-style:italic;line-height:1.5;margin:4px 0}
+.author-note .label{font-size:11px}
+.note-wrap{margin-top:20px}
+.note-wrap label{display:block;color:var(--wine);font-weight:700;font-size:15px;margin-bottom:7px}
+.note-wrap textarea{width:100%;min-height:100px;border:1px solid var(--milk);background:#fffaf2;border-radius:9px;padding:12px;font:inherit;font-size:16px;color:var(--ink);resize:vertical;line-height:1.5}
+.note-wrap textarea:focus{outline:2px solid var(--wine);outline-offset:1px}
+.result .actions{margin-top:16px}
+.result-panel{background:var(--paper);border:1px solid var(--milk);padding:24px;border-radius:14px;margin-top:24px}
+@media(max-width:750px){.step{grid-template-columns:1fr;gap:16px}.step-num{font-size:49px}.author-note{grid-column:1}.note-wrap textarea{min-height:85px}.step-head{margin-bottom:10px}}
+
+/* Единый блок связи */
+.contact-card{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:8px 0 30px}.contact-copy h2{color:var(--sand)}.contact-copy p{margin:16px 0 22px}.footer .contact-action{background:var(--milk);color:var(--ink);font-weight:750}.contact-title{font-size:15px!important;font-weight:650;margin:0 0 12px!important}.footer .socials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 10px}.contact-channels .socials a{padding:10px 8px;justify-content:center;gap:5px;font-size:14px;min-width:0}.contact-channels .social-icon{flex:0 0 22px;width:22px;height:22px;font-size:11px}.contact-channels .footnote{color:var(--sand);font-size:14px;line-height:1.45;margin:10px 0 0}.contact-bottom{border-top:1px solid var(--milk);display:flex;gap:15px;align-items:center;justify-content:space-between;padding-top:22px}.contact-bottom p{margin:3px 0 0}.footer .contact-share{background:transparent;color:var(--sand);border:1px solid var(--milk);font-weight:600}.footer .contact-share:hover{background:#ffffff18}@media(max-width:900px){.contact-card{grid-template-columns:1fr;gap:24px}.contact-bottom{flex-wrap:wrap}}@media(max-width:420px){.contact-channels .socials a{font-size:12px;padding:10px 5px;gap:4px}.contact-channels .social-icon{display:none}.contact-share{width:100%}}
+
+/* Финальная палитра: вишнёвая бургунди, эспрессо и сливочный. */
+:root{--sand:#FFF5E7;--paper:#FFFCF6;--ink:#39221C;--wine:#80183F;--red:#80183F;--milk:#C68F71;--muted:#805642;--cocoa-light:#F5E3D0;--gold:#F4D6B7}
+body{background:var(--sand);color:var(--ink)}header,.footer{background:#39221C;color:#FFF5E7}.hero h1{color:#39221C}.accent{color:#80183F}.mini{background:#80183F;border-color:#80183F;box-shadow:0 12px 30px #501b2524}.mini h2{color:#FFF5E7}.tile{background:#F0E6DF;color:#39221C;border:2px solid transparent;box-shadow:none;padding:9px 3px;min-height:96px}.tile:hover{border-color:#FFF5E7;filter:brightness(.97)}.tile b{font:800 27px/1.1 'Segoe UI',sans-serif;display:block;margin-bottom:4px}.tile span{font-size:13px;font-weight:700}.tile small{font-size:10px;font-weight:700;margin-top:4px}.tile.good{background:#CBE9D5;color:#175539}.tile.mid{background:#FFE0A9;color:#744000}.tile.bad{background:#F9C6CC;color:#72152D}.tile.unknown{background:#F0E6DF;color:#614B44}.tile.active{border:3px solid #FFF5E7}.map-total{font:800 26px/1.25 'Segoe UI',sans-serif;margin:12px 0 4px;color:#FFF5E7}.legend{display:flex;gap:8px;flex-wrap:wrap;font-size:12px;margin:12px 0}.legend span{display:inline-flex;align-items:center;gap:5px}.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}.prep{background:#F5E3D0}.step{border-top-color:#80183F;border-color:#D7A78C;border-top:4px solid #80183F}.prompt{background:#F7EBDD;border-left-color:#80183F}.author-note p{font-family:Alice,Georgia,serif;color:#39221C}.check{grid-template-columns:1fr 96px;align-items:center;gap:10px}.check select,.context select{width:100%;background:#FFFCF6;border:1px solid #AA7457;border-radius:8px;padding:10px 8px;font:inherit;font-size:16px;color:#39221C}.check select.good{background:#CBE9D5;color:#175539}.check select.mid{background:#FFE0A9;color:#744000}.check select.bad{background:#F9C6CC;color:#72152D}.context{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 0}.context label{font-weight:700;display:grid;gap:6px}.rubric{font-size:15px;margin-top:14px}.priority{padding:10px 0;border-bottom:1px solid #E1C5AF}.priority strong{color:#80183F}.footer .contact-action{background:#F2D2B9;color:#39221C}.footer .primary-link{background:#80183F;color:#FFF5E7}.footer .socials a{border-color:#C68F71}.result-panel{border-color:#D1A389}.ornament{background-color:#FFF5E7;background-image:linear-gradient(45deg,transparent 42%,#80183F 42% 48%,transparent 48%),linear-gradient(-45deg,transparent 42%,#805642 42% 48%,transparent 48%)}@media(max-width:600px){.context{grid-template-columns:1fr}.tile{min-height:88px}.tile span{font-size:12px}.tile small{font-size:9px}}
+/* Адаптивная современная классика — согласование дизайна */
+:root{--sand:#F2F1F4;--paper:#FFFFFF;--ink:#39221C;--wine:#80183F;--red:#80183F;--milk:#B5A1A7;--muted:#715B56;--cocoa-light:#E9E4E7;--gold:#E3D7DA}
+html{scroll-padding-top:18px}
+body{background:var(--sand);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.6}
+.wrap{max-width:1180px;padding-inline:28px}
+header,.footer{background:var(--ink);color:var(--sand)}
+header{padding:18px 0}
+.name{letter-spacing:.025em;line-height:1.35}.name small{font-family:inherit;color:#E3D7DA}
+.progressbox{min-width:190px}
+progress{accent-color:#E3D7DA}
+.ornament{height:8px;opacity:1;background-color:var(--sand);background-image:linear-gradient(45deg,transparent 42%,var(--wine) 42% 49%,transparent 49%),linear-gradient(-45deg,transparent 42%,var(--wine) 42% 49%,transparent 49%);background-size:18px 8px}
+.hero{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);padding-block:52px 44px}
+.hero>*{min-width:0}
+h1,h2{font-family:Fira, "Arial Narrow",system-ui,sans-serif;font-weight:900;letter-spacing:-.035em;line-height:1.08;overflow-wrap:break-word}
+.hero h1{color:var(--ink);font-size:clamp(48px,5.7vw,85px);text-wrap:balance}
+.accent{color:var(--wine)}.intro{font-size:clamp(17px,1.8vw,22px);line-height:1.55}
+.hero a{display:inline-flex;align-items:center;min-height:48px;border-bottom:2px solid var(--wine);text-decoration:none;padding:4px 0}
+.mini{background:var(--wine);color:var(--sand);border:0;border-radius:20px;padding:24px;box-shadow:0 12px 30px #39221C24}
+.mini h2{color:var(--sand);font-size:clamp(28px,3vw,38px)}.mini p{line-height:1.5}
+.map-total{color:#fff;font-size:35px;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.nine{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.tile{border:2px solid transparent;min-width:0;min-height:100px;padding:8px 3px;border-radius:10px;overflow-wrap:anywhere;box-shadow:none;background:#E5E0E2;color:var(--ink)}
+.tile.unknown{background:#E5E0E2;color:#52484B}.tile:hover{background:#E5E0E2;border-color:#fff;filter:brightness(.97)}
+.tile.good,.tile.good:hover{background:#CBE9D5;color:#175539}.tile.mid,.tile.mid:hover{background:#FFE0A9;color:#744000}.tile.bad,.tile.bad:hover{background:#F9C6CC;color:#72152D}
+.tile b{font:800 29px/1.05 system-ui,sans-serif}.tile span{font-size:13px;font-weight:750;line-height:1.15}.tile small{font-size:11px;line-height:1.15;letter-spacing:0}
+.tile.active{border:3px solid #fff}
+.legend{gap:7px 12px;font-size:12px;line-height:1.25}
+.prep{background:#E9E4E7;border-color:#C6B9BE;padding-block:28px}
+.prep strong{color:var(--wine);letter-spacing:.04em}
+.context{margin-bottom:12px}
+.check select,.context select{background:#fff;border:1px solid #A28E95;color:var(--ink);border-radius:8px;min-height:48px}
+.check{border-color:#D7CFD2}
+.actions{gap:12px;margin:34px 0 18px}.actions h2{font-size:clamp(30px,3.8vw,48px)}
+button{min-height:44px;background:var(--wine);color:#fff;border-radius:8px;font-size:16px;line-height:1.3}
+button:hover{background:#63122F}button.secondary{color:var(--ink);border-color:#9A858C}button.secondary:hover{background:#E9E4E7}
+.step{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;background:#fff;border:1px solid #D7CFD2;border-top:4px solid var(--wine);border-radius:16px;padding:30px}
+.step>*{min-width:0}.step-head{gap:10px}.step-num{font-size:54px}.step-kicker{font-size:12px;line-height:1.3}
+.step h2{font-size:clamp(29px,3.1vw,40px);line-height:1.13}
+.prompt{background:#E9E4E7;color:var(--ink);border-left:4px solid var(--wine);border-radius:0 12px 12px 0;font-size:16px;line-height:1.6;padding:20px}
+.author-note{background:#F2F1F4;border:0;border-left:3px solid var(--wine);padding:17px 19px;border-radius:0 8px 8px 0}
+.author-note p{font-family:Alice,Georgia,serif;font-size:20px;line-height:1.55;color:var(--ink)}
+.note-wrap textarea{background:#fff;border-color:#B5A1A7;font-size:16px}
+.status{border-color:#B5A1A7}.status.complete{background:var(--wine);color:#fff}
+.result-panel{background:#fff;border-color:#D7CFD2}.priority{border-color:#D7CFD2}
+.footer h2{color:#F2F1F4;font-size:clamp(30px,4vw,48px)}
+.footer .contact-action{background:#E3D7DA;color:var(--ink)}.footer .primary-link{background:var(--wine);color:#fff;min-height:48px}.footer .primary-link:hover{background:#A12853}
+.footer .socials a{border-color:#B5A1A7;min-height:46px;color:var(--sand)}
+.footer .contact-share{color:var(--sand);border-color:#B5A1A7}
+@media(max-width:860px){
+ .wrap{padding-inline:20px}
+ .hero,.step,.contact-card{grid-template-columns:minmax(0,1fr)}
+ .hero{padding-block:30px;gap:24px}
+ .hero h1{font-size:clamp(38px,7.8vw,68px)}
+ .mini{padding:22px}
+ .step{gap:20px;padding:24px}
+ .step h2{font-size:34px}
+ .author-note{grid-column:1}
+ .tile{min-height:95px}
+ .contact-card{gap:24px}
+ .contact-bottom{flex-wrap:wrap}
+}
+@media(max-width:540px){
+ .wrap{padding-inline:16px}
+ header{padding:13px 0}
+ .head{gap:12px}.name{font-size:13px}.name small{font-size:12px}.progressbox{min-width:0;flex:1 0 100%}
+ .hero{padding-block:25px;gap:24px}.hero h1{font-size:clamp(34px,9.3vw,49px)}
+ .intro{font-size:17px;margin-block:14px}
+ .mini{padding:16px;border-radius:13px}.mini h2{font-size:27px}
+ .nine{gap:6px;margin-block:14px}.tile{min-height:95px;padding:7px 3px}.tile b{font-size:25px}.tile span{font-size:12px}.tile small{font-size:10px}
+ .context{grid-template-columns:1fr;gap:14px}.prep{padding:23px 0}
+ .step{padding:17px;gap:20px;border-radius:12px;margin-block:18px}
+ .step h2{font-size:29px}.step-num{font-size:43px}.step-kicker{font-size:10px}.status{font-size:12px;padding:7px 8px}.step-head{gap:7px}
+ .check{grid-template-columns:minmax(0,1fr) 92px;gap:9px}.check strong{font-size:16px}.check span{font-size:14px}
+ .prompt{padding:14px;font-size:16px}.step button{width:100%}
+ .author-note{padding:14px 12px;grid-template-columns:24px minmax(0,1fr);gap:8px}.author-note p{font-size:18px}
+ .actions{align-items:stretch;margin-top:27px}.actions h2{width:100%;margin-bottom:2px}.actions button{flex:1 1 100%;width:100%}
+ .result-panel{padding:17px}
+ .footer{padding:30px 0}.footer .contact-action,.footer .primary-link{width:100%;justify-content:center;text-align:center;margin:0 0 10px}.footer .socials{gap:6px}.contact-channels .socials a{font-size:13px;padding:10px 5px}
+ .contact-share{width:100%}
+}
+@media(max-width:350px){.wrap{padding-inline:12px}.mini{padding:12px}.tile span{font-size:11px}.tile small{font-size:9px}.step{padding:14px}.step-kicker{flex-basis:45%}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+
+.step{grid-template-areas:"intro prompt" "scoring prompt" "author author";grid-template-rows:auto 1fr auto;row-gap:14px}
+.step-intro{grid-area:intro}.step-prompt{grid-area:prompt}.step-scoring{grid-area:scoring}.author-note{grid-area:author}
+@media(max-width:860px){.step{grid-template-areas:"intro" "prompt" "scoring" "author";grid-template-rows:auto;row-gap:20px}.step-scoring .checks{margin-top:0}.step-prompt button{width:100%}}
+
+/* Навигация: самостоятельное прохождение без объяснений автора. */
+.start-link,.next-link{display:inline-flex!important;align-items:center;justify-content:center;min-height:48px;padding:13px 20px!important;background:var(--wine);color:#fff!important;border-radius:8px;border:0!important;text-decoration:none;font-weight:750}
+.start-link:hover,.next-link:hover{background:#63122F}
+.next-link{margin-top:20px}
+.journey{padding-block:0 36px}
+.journey h2{font-size:clamp(29px,3.8vw,42px);margin-bottom:18px}
+.journey-list{margin:0;padding:0;list-style:none;counter-reset:journey;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.journey-list li{position:relative;counter-increment:journey;padding:16px 15px 18px;background:var(--paper);border:1px solid #D7CFD2;border-top:3px solid var(--wine);border-radius:8px;display:grid;align-content:start;gap:7px;min-width:0}
+.journey-list li:before{content:counter(journey,decimal-leading-zero);font-size:30px;font-weight:900;color:var(--wine);line-height:1.05}
+.journey-list strong{font-size:17px;line-height:1.25}
+.journey-list span{font-size:15px;line-height:1.5}
+.journey-tip{margin-top:12px;padding:13px 16px;background:#E9E4E7;border-left:3px solid var(--wine);font-size:15px}
+.scoring-title{font-size:19px;color:var(--wine);margin:0 0 7px;line-height:1.3}
+.scoring-help{font-size:15px;line-height:1.5;margin:0 0 14px}
+.step-scoring .checks{margin-top:4px}
+.check{grid-template-columns:minmax(0,1fr) 132px;align-items:center}
+.score-field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.check .score-label{font-size:11px;font-weight:750;color:var(--wine);letter-spacing:.025em;line-height:1.2}
+.check select{font-size:15px;cursor:pointer;min-height:48px;padding-inline:8px}
+.step-prompt button{min-height:48px;width:100%;margin-bottom:5px}
+.map-link{display:inline-block;color:var(--wine);font-weight:700;font-size:15px;padding:12px 0}
+#growth-map,#start,#work{scroll-margin-top:14px}
+@media(max-width:860px){.journey-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.journey{padding-bottom:25px}.journey-list{grid-template-columns:1fr;gap:9px}.journey-list li{grid-template-columns:37px minmax(0,1fr);column-gap:12px;padding:14px 12px}.journey-list li:before{grid-row:1/3;align-self:start}.journey-list span{grid-column:2}.journey-list strong{grid-column:2}.journey-tip{font-size:14px}.check{grid-template-columns:minmax(0,1fr) 116px}.check select{font-size:14px}.score-field{gap:4px}.start-link,.next-link{width:100%;text-align:center}}
+
+</style></head>
+<body><header><div class="wrap head"><div class="name">ИННА МАРДАРЬ<small>Скрытое не продаётся</small></div><div class="progressbox"><span id="count" aria-live="polite">Оценено 0 из 9</span><progress id="progress" max="9" value="0"></progress></div></div></header><div class="ornament" aria-hidden="true"></div>
+<main><div class="wrap hero"><div><h1>Объявление смотрят.<br><span class="accent">Почему не пишут?</span></h1><p class="intro">Девять оценок и три готовых запроса к нейросети. Разберите своё объявление и выберите, что исправить в первую очередь.</p><a class="start-link" href="#start">Начать проверку ↓</a></div><aside class="mini" id="growth-map"><h2>Карта роста вашего объявления</h2><p>Клетки заполнятся цветом, когда вы внесёте оценки. Нажмите на любую клетку, чтобы перейти к её полю с баллами.</p><div id="mapTotal" class="map-total" aria-live="polite">— / 100</div><div class="nine" id="tiles"></div><p class="footnote"><span class="legend"><span><i style="background:#CBE9D5"></i>8–10 Всё хорошо</span><span><i style="background:#FFE0A9"></i>5–7 Улучшить</span><span><i style="background:#F9C6CC"></i>0–4 Исправить</span><span><i style="background:#F0E6DF"></i>Нет оценки</span></span>Баллы помогают выбрать правки, но не предсказывают продажи.</p></aside></div>
+<section class="wrap journey" aria-labelledby="journey-title"><h2 id="journey-title">Как пройти проверку</h2><ol class="journey-list"><li><strong>Ответьте на два вопроса</strong><span>Выберите, что продаёте и как оплачиваете Авито.</span></li><li><strong>Скопируйте запрос</strong><span>Нажмите «Копировать промпт», вставьте его в свой чат с ИИ и отправьте материалы объявления.</span></li><li><strong>Внесите баллы</strong><span>Вернитесь в гайд. Нажмите на поле «Выбрать» рядом с каждым критерием и перенесите оценку ИИ.</span></li><li><strong>Посмотрите результат</strong><span>Карта окрасится автоматически. Внизу появятся три приоритетные правки по вашим оценкам.</span></li></ol><p class="journey-tip"><strong>Важно:</strong> гайд не подключён к ИИ. Баллы вы переносите сами, а цвета и итог рассчитываются автоматически.</p></section>
+<section class="prep" id="start"><div class="wrap"><strong>СНАЧАЛА ДВА ВОПРОСА</strong><div class="context"><label for="selling">Что вы продаёте?<select id="selling"><option value="">Выберите вариант</option><option>Личные вещи</option><option>Изделия ручной работы</option><option>Товары</option><option>Услуги</option></select></label><label for="payment">За что вы платите на Авито?<select id="payment"><option value="">Выберите вариант</option><option>Размещаю бесплатно</option><option>За размещение</option><option>За просмотры</option><option>Другой способ оплаты</option><option>Не знаю</option></select></label></div><p class="rubric">Ваши ответы подставятся в три промпта. Если не знаете тариф, выберите «Не знаю».</p><strong>ПОДГОТОВЬТЕ</strong><p>Текст объявления, 1–3 фотографии, цену и статистику просмотров и контактов за один и тот же период, если она есть. Откройте один чат с ИИ и отправляйте запросы по очереди. Не передавайте телефоны клиентов и личные данные.</p><a class="next-link" href="#work">Перейти к первому промпту ↓</a></div></section>
+<div class="wrap" id="work"><div class="actions"><h2>Проверяем по шагам</h2><button id="copyAll">Копировать 3 запроса</button><button class="secondary" id="reset">Сбросить проверку</button></div><div id="steps"></div><section class="result"><h2>Что сделать после проверки</h2><p>Выберите одну правку, запишите исходные показатели и дату изменения. Затем сравните просмотры и контакты за сопоставимый период. Если просмотров почти нет, сначала проверяйте спрос и видимость, а не только текст. Нейросеть предложит гипотезы, но не знает реальные причины отказа без данных.</p><div class="result-panel"><h3>Ваши точки роста</h3><p class="footnote">Здесь автоматически появятся критерии с самыми низкими баллами и подсказки, что улучшить.</p><div id="priorities" aria-live="polite"></div><h3 style="margin-top:24px">Мои следующие действия</h3><div class="note-wrap"><label for="finalNote">Что исправлю в первую очередь?</label><textarea id="finalNote" placeholder="Например: проверю фото, уточню цену и запишу показатели до правки."></textarea></div><p class="footnote" id="saveInfo">Заметки сохраняются только в этом браузере. Никому автоматически не отправляются.</p></div><div class="actions"><button id="copyResult">Скопировать результат</button><button id="downloadResult" class="secondary">↓ Скачать результат</button><a href="#work" style="color:var(--wine)">Вернуться к проверке</a></div></section></div></main>
+<footer class="footer"><div class="wrap"><div class="contact-card"><div class="contact-copy"><h2>Хотите узнать, что ещё мешает вашим продажам?</h2><p>Получите бесплатный персональный мини-разбор от Инны Мардарь. Напишите «РАЗБОР» в сообщения ВКонтакте. Если хотите, приложите ссылку на объявление и свою карту роста — я подскажу, что вы могли не заметить.</p><button id="copyWord" class="contact-action">Копировать слово «РАЗБОР»</button> <a class="primary-link" href="https://vk.com/club186911985" target="_blank" rel="noopener noreferrer">Получить мини-разбор →</a></div><div class="contact-channels"><p class="contact-title">Выберите удобную площадку</p><nav class="socials" aria-label="Социальные сети Инны"><a href="https://vk.com/club186911985" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true">ВК</span>ВКонтакте</a><a href="https://t.me/InnaAvito" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true">↗</span>Telegram</a><a href="https://max.ru/channel_id860322136454_biz" target="_blank" rel="noopener noreferrer"><span class="social-icon" aria-hidden="true">М</span>MAX</a></nav><p class="footnote">В ВКонтакте напишите в сообщения группы. Telegram и MAX открывают мои каналы.</p></div></div><div class="contact-bottom"><div><strong>Инна Мардарь</strong><p class="footnote">Авитолог с нейросетями</p></div><button id="shareContacts" class="contact-share">↗ Поделиться контактами автора</button></div></div></footer><div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script>
+
+const groups=[
+{title:'Замечают ли ваше объявление?',hint:'Покупатель должен быстро понять, что вы предлагаете.',checks:[['Заголовок','Сразу понятно, что вы продаёте?','Уточните название товара или услуги словами покупателя.'],['Первое фото','Хочется открыть объявление?','Выберите чёткое реальное фото, где хорошо виден товар или результат услуги.'],['Первые строки','Понятно, почему предложение интересно?','Начните с главной пользы или конкретного свойства.']],advice:'Иногда достаточно изменить первые две строки, а не переписывать всё объявление.',task:'Проверь заголовок, первое фото и первые строки глазами покупателя. Сопоставь название с тем, что ищет клиент; проверь, ясно ли фото показывает товар или результат услуги. Если фото не приложено, не оценивай его.'},
+{title:'Почему должны купить именно у вас?',hint:'Разберитесь, что помогает покупателю принять решение.',checks:[['Цена','Понятно, за что человек платит?','Уточните цену и что в неё входит; сравните сопоставимые предложения.'],['Доверие','Есть реальные причины вам поверить?','Добавьте подтверждённый факт, фото товара, работы или реальный отзыв, если есть.'],['Условия','Понятно, как и когда получить товар или услугу?','Укажите реальные сроки, условия получения или район работы.']],advice:'Один конкретный факт убедительнее длинного списка общих обещаний.',task:'Проверь цену, доверие и условия: ясность стоимости, реальные доказательства, преимущества относительно сопоставимых предложений, если есть данные, сроки и получение. Не придумывай конкурентов, отзывы, гарантии или скидки.'},
+{title:'Что мешает получить покупателя?',hint:'Проверьте путь от просмотра к обращению.',checks:[['Как купить','Понятно, что сделать дальше?','Предложите один простой следующий шаг: написать, узнать наличие или согласовать время.'],['Видимость','Покупатели находят ваше объявление?','Проверьте спрос, категорию, географию и доступные показы.'],['Результаты','Вы знаете, сколько смотрят и обращаются?','Зафиксируйте просмотры, контакты и при наличии продажи за сопоставимый период.']],advice:'Не меняйте всё сразу: одна правка и сравнение показателей помогают понять, что работает.',task:'Проверь понятность следующего шага, видимость и результаты. Спроси категорию, географию, доступные показы, просмотры, контакты, продажи и период. Не путай показы с просмотрами и контакты с продажами. Если нет данных о спросе или статистике, не оценивай соответствующий критерий. Если просмотры больше нуля и периоды совпадают, вычисли контакты / просмотры × 100%, поясни ограничения. Предложи один тест с фиксацией показателей до и после.'}
+];
+const all=groups.flatMap(g=>g.checks);
+const $=id=>document.getElementById(id);
+const contacts='Инна Мардарь — авитолог с нейросетями\nВКонтакте: https://vk.com/club186911985\nTelegram: https://t.me/InnaAvito\nMAX: https://max.ru/channel_id860322136454_biz\nДля бесплатного мини-разбора напишите «РАЗБОР» в сообщения группы ВК.';
+const key='inna-avito-guide-growth-v1';
+let scores=Array(9).fill(null),notes=['','',''],finalNote='',selling='',payment='';
+try{const s=JSON.parse(localStorage.getItem(key));if(s){if(Array.isArray(s.scores)&&s.scores.length===9)scores=s.scores.map(x=>Number.isInteger(x)&&x>=0&&x<=10?x:null);if(Array.isArray(s.notes)&&s.notes.length===3)notes=s.notes.map(x=>typeof x==='string'?x:'');finalNote=typeof s.finalNote==='string'?s.finalNote:'';selling=typeof s.selling==='string'?s.selling:'';payment=typeof s.payment==='string'?s.payment:''}}catch{}
+function node(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
+function level(v){return v===null?'unknown':v>=8?'good':v>=5?'mid':'bad'}
+function status(v){return v===null?'Нет оценки':v>=8?'Всё хорошо':v>=5?'Улучшить':'Исправить'}
+function promptFor(i){return 'Я самостоятельно продаю на Авито. Что продаю: '+(selling||'[уточни у меня]')+'. За что плачу: '+(payment||'[уточни у меня]')+'.\n\n'+(i===0?'Сначала попроси текст, цену, фотографии и доступную статистику объявления (без личных данных). Дождись материалов. ':'Продолжи в этом же чате на основе переданных материалов. Если их нет, сначала запроси. ')+groups[i].task+'\n\nДля каждого из трёх критериев отдельно дай: название, оценку от 0 до 10 (0–4 — исправить, 5–7 — улучшить, 8–10 — всё хорошо), конкретное обоснование по моим материалам и одну посильную правку. 0 — серьёзный недостаток, а не отсутствие данных. Если информации недостаточно, напиши «нет оценки» и задай вопрос. Не выдумывай факты и тарифы. Объясняй простыми словами, без профессионального жаргона. В конце выбери одну приоритетную правку. Это ориентировочная оценка, не прогноз продаж.'}
+function save(){try{localStorage.setItem(key,JSON.stringify({scores,notes,finalNote,selling,payment}))}catch{$('saveInfo').textContent='Локальное сохранение недоступно. Скачайте результат.'}}
+all.forEach((c,i)=>{const t=node('button','','tile');t.id='tile'+i;t.type='button';t.append(node('b','—'),node('span',c[0]),node('small','Нет оценки'));t.onclick=()=>{$('score'+i).focus();$('score'+i).scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};$('tiles').append(t)});
+groups.forEach((g,gi)=>{const s=node('article','','step'),left=node('div','','step-intro'),right=node('div','','step-prompt'),scoring=node('div','','step-scoring'),head=node('div','','step-head'),stat=node('span','','status'),bar=node('div','','step-bar'),fill=node('span');stat.id='status'+gi;fill.id='bar'+gi;bar.append(fill);head.append(node('span',String(gi+1).padStart(2,'0'),'step-num'),stat);left.append(head,bar,node('h2',g.title),node('p',g.hint),node('p','Сначала отправьте запрос в ИИ, затем вернитесь к оценкам этого шага.','rubric'));const checks=node('div','','checks');
+const scoringTitle=node('h3','2. Поставьте баллы','scoring-title'),scoringHelp=node('p','Нажмите «Выбрать» напротив каждого пункта и выберите оценку от 0 до 10. Например, ИИ дал 4 балла — выберите 4 / 10. Если данных нет, оставьте поле без оценки.','scoring-help');scoring.append(scoringTitle,scoringHelp);
+g.checks.forEach((c,ci)=>{const i=gi*3+ci,l=node('label','','check'),input=node('select'),detail=node('div');input.id='score'+i;input.setAttribute('aria-label',c[0]+': оценка от 0 до 10');const opt=node('option','Выбрать');opt.value='';input.append(opt);for(let n=0;n<=10;n++){const o=node('option',String(n)+' / 10');o.value=String(n);input.append(o)}input.value=scores[i]===null?'':String(scores[i]);input.onchange=()=>{scores[i]=input.value===''?null:Number(input.value);update()};detail.append(node('strong',c[0]),node('span',c[1]));const field=node('div','','score-field');field.append(node('span','Поставить балл','score-label'),input);l.append(detail,field);checks.append(l)});
+scoring.append(checks);const note=node('div','','note-wrap'),label=node('label','3. Мои заметки (по желанию)'),area=node('textarea');area.id='note'+gi;label.htmlFor=area.id;area.value=notes[gi];area.placeholder='Запишите обоснование оценки или конкретную правку.';area.oninput=()=>{notes[gi]=area.value;save()};note.append(label,area);scoring.append(note);const mapLink=node('a','Посмотреть карту роста ↑','map-link');mapLink.href='#growth-map';scoring.append(mapLink);
+const b=node('button','Копировать промпт');b.onclick=()=>copy(promptFor(gi));const p=node('div',promptFor(gi),'prompt');p.id='prompt'+gi;right.append(node('h3','1. Скопируйте промпт','scoring-title'),node('p','Нажмите кнопку. Вставьте текст в тот же чат с ИИ, где проверяете своё объявление. Дождитесь ответа с тремя оценками.','scoring-help'),b,p);
+const author=node('aside','','author-note'),mark=node('span','✎','author-icon'),words=node('div');mark.setAttribute('aria-hidden','true');words.append(node('div','СОВЕТ АВТОРА','label'),node('p',g.advice),node('small','Инна Мардарь'));author.append(mark,words);s.append(left,right,scoring,author);$('steps').append(s)});
+function scored(){return scores.filter(x=>x!==null).length}
+function total(){return scored()===9?Math.round(scores.reduce((a,b)=>a+b,0)/90*100):null}
+function priorityList(){return scores.map((v,i)=>({v,i})).filter(x=>x.v!==null&&x.v<8).sort((a,b)=>a.v-b.v||a.i-b.i).slice(0,3)}
+function update(){const n=scored(),sum=total();$('count').textContent='Оценено '+n+' из 9';$('progress').value=n;$('mapTotal').textContent=(sum===null?'—':sum)+' / 100'+(sum===null?' · '+n+'/9':'');
+scores.forEach((v,i)=>{const t=$('tile'+i),sel=$('score'+i);t.className='tile '+level(v);t.children[0].textContent=v===null?'—':String(v);t.children[2].textContent=status(v);t.setAttribute('aria-label',all[i][0]+': '+(v===null?'нет оценки':v+' из 10, '+status(v)));sel.className=level(v);sel.value=v===null?'':String(v)});
+groups.forEach((g,i)=>{const k=scores.slice(i*3,i*3+3).filter(x=>x!==null).length,s=$('status'+i);s.textContent=k===3?'✓ Сделано':k===0?'Не сделано':k+' из 3';s.classList.toggle('complete',k===3);$('bar'+i).style.width=k/3*100+'%';$('prompt'+i).textContent=promptFor(i)});
+const p=$('priorities');p.replaceChildren();const list=priorityList();if(n===0)p.append(node('p','После выставления баллов здесь появятся ваши приоритетные правки.'));else if(!list.length)p.append(node('p',n===9?'По вашим оценкам все критерии в хорошей зоне. Проверьте результат на реальных показателях.':'У оценённых критериев пока нет низких баллов. Закончите проверку.'));else{list.forEach(({i,v})=>{const el=node('div','','priority');el.append(node('strong',all[i][0]+' · '+v+'/10 — '+status(v)),node('div',all[i][2]));p.append(el)});if(n<9)p.append(node('p','Предварительный список: '+(9-n)+' критериев ещё без оценки.','footnote'))}save()}
+$('selling').value=selling;$('payment').value=payment;$('selling').onchange=()=>{selling=$('selling').value;update()};$('payment').onchange=()=>{payment=$('payment').value;update()};
+$('finalNote').value=finalNote;$('finalNote').oninput=()=>{finalNote=$('finalNote').value;save()};
+let timer;function say(t){$('toast').textContent=t;clearTimeout(timer);timer=setTimeout(()=>$('toast').textContent='',2500)}
+async function copy(t){try{await navigator.clipboard.writeText(t);say('Скопировано')}catch{const a=node('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();if(ok)say('Скопировано');else window.prompt('Скопируйте текст вручную:',t)}}
+function result(){return 'КАРТА РОСТА МОЕГО ОБЪЯВЛЕНИЯ\n'+new Date().toLocaleDateString('ru-RU')+'\nЧто продаю: '+(selling||'—')+'\nОплата: '+(payment||'—')+'\nОценено: '+scored()+' из 9\nИтог: '+(total()===null?'пока не рассчитан':total()+'/100')+'\nСамооценка, не прогноз продаж.\n\n'+groups.map((g,i)=>'ШАГ '+(i+1)+' — '+g.title+'\n'+g.checks.map((c,j)=>{const v=scores[i*3+j];return c[0]+': '+(v===null?'нет оценки':v+'/10 — '+status(v))}).join('\n')+'\nМои заметки: '+(notes[i].trim()||'—')).join('\n\n')+'\n\nПРИОРИТЕТНЫЕ ПРАВКИ\n'+(priorityList().map(({i,v})=>all[i][0]+' ('+v+'/10): '+all[i][2]).join('\n')||'Пока нет критериев с оценкой ниже 8.')+'\n\nМОИ СЛЕДУЮЩИЕ ДЕЙСТВИЯ\n'+(finalNote.trim()||'—')+'\n\n'+contacts}
+$('copyAll').onclick=()=>copy(groups.map((g,i)=>'ШАГ '+(i+1)+' — '+g.title+'\n'+promptFor(i)).join('\n\n'));
+$('copyWord').onclick=()=>copy('РАЗБОР');$('copyResult').onclick=()=>copy(result());$('downloadResult').onclick=()=>{const blob=new Blob(['\ufeff',result()],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=node('a');a.href=url;a.download='Карта роста моего объявления.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);say('Файл подготовлен')};
+$('shareContacts').onclick=async()=>{if(navigator.share){try{await navigator.share({title:'Контакты Инны Мардарь',text:contacts});return}catch(e){if(e.name==='AbortError')return}}await copy(contacts)};
+$('reset').onclick=()=>{if(confirm('Сбросить оценки, ответы и заметки этой проверки?')){scores.fill(null);notes=['','',''];finalNote=selling=payment='';$('selling').value=$('payment').value=$('finalNote').value='';groups.forEach((g,i)=>$('note'+i).value='');update()}};update();
+</script></body></html>
